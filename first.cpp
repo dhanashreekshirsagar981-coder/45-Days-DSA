@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+  int con1=(15>5);
+  int con2=(5<12);
+  cout<<(con1&&con2);
+  return 0;
+}
+
+  
+  
+ 
